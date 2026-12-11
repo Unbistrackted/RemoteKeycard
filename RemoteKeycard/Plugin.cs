@@ -39,14 +39,14 @@ public class Plugin : Plugin<Config>
 
 #else
     /// <inheritdoc />
-    public override Version RequiredApiVersion { get; } = new(LabApi.Features.LabApiProperties.CompiledVersion);
+    public override Version RequiredApiVersion { get; } = new(1, 1, 7);
 
     /// <inheritdoc />
     public override string Description => "Plugin that allows you to use your keycards without the need of having them on your hand all the time";
 #endif
 
     /// <inheritdoc />
-    public override Version Version => new(3, 4, 2);
+    public override Version Version => new(3, 5, 0);
 
     /// <inheritdoc />
 #if EXILED
