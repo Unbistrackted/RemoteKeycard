@@ -25,10 +25,10 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<Reference Include="Assembly-CSharp-firstpass" HintPath="$(EXILED_References)\Assembly-CSharp-firstpass.dll" Private="false" />
-		<Reference Include="UnityEngine" HintPath="$(EXILED_References)\UnityEngine.dll" Private="false" />
-		<Reference Include="UnityEngine.CoreModule" HintPath="$(EXILED_References)\UnityEngine.CoreModule.dll" Private="false" />
-		<Reference Include="Mirror" HintPath="$(EXILED_References)\Mirror.dll" Private="false" />
+		<Reference Include="Assembly-CSharp-firstpass" HintPath="$(SL_NEW_References)\Assembly-CSharp-firstpass.dll" Private="false" />
+		<Reference Include="UnityEngine" HintPath="$(SL_NEW_References)\UnityEngine.dll" Private="false" />
+		<Reference Include="UnityEngine.CoreModule" HintPath="$(SL_NEW_References)\UnityEngine.CoreModule.dll" Private="false" />
+		<Reference Include="Mirror" HintPath="$(SL_NEW_References)\Mirror.dll" Private="false" />
 	</ItemGroup>
 
 	<ItemGroup Condition="'$(Configuration)' == 'EXILED'">
@@ -36,8 +36,8 @@
 	</ItemGroup>
 
 	<ItemGroup Condition="'$(Configuration)' == 'LabAPI'">
-		<PackageReference Include="Northwood.LabAPI" Version="1.1.5" />
-		<Reference Include="Assembly-CSharp-Publicized" HintPath="$(EXILED_References)\Assembly-CSharp-Publicized.dll" Private="false" />
+		<PackageReference Include="Northwood.LabAPI" Version="2.0.0-beta.1" />
+		<Reference Include="Northwood.SCPSL" HintPath="$(SL_NEW_References)\Northwood.SCPSL-Publicized.dll" Private="false" />
 	</ItemGroup>
 	
 </Project>
