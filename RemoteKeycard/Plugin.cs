@@ -39,7 +39,7 @@ public class Plugin : Plugin<Config>
 
 #else
     /// <inheritdoc />
-    public override Version RequiredApiVersion { get; } = new(1, 1, 7);
+    public override Version RequiredApiVersion { get; } = new(2, 0, 0);
 
     /// <inheritdoc />
     public override string Description => "Plugin that allows you to use your keycards without the need of having them on your hand all the time";
